@@ -57,4 +57,6 @@ Benchmark-Based Reference Model for Evaluating Botnet Detection Tools Driven
 by Traffic-Flow Analytics. Sensors, 20(16), 4501.
 https://doi.org/10.3390/s20164501
 
-Thesis advisor: Marco Antonio Sotelo Monge.
+I did the experiments and wrote all the code in this repo. My thesis advisor,
+Marco Antonio Sotelo Monge, guided the research. Jorge Maestre Vidal reviewed
+the paper and gave feedback and suggestions before it was published.
