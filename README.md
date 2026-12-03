@@ -16,8 +16,7 @@ I tested five classifiers with scikit-learn:
 - K-Nearest Neighbors
 
 First I trained each model with default settings. Then I tuned them with
-Grid Search, and the results got better. The folders with "GS" in the name
-have those tuned versions.
+Grid Search, and the results got better.
 
 ## Datasets
 
@@ -32,19 +31,19 @@ path before running them.
 
 ## Folders
 
-The folder names are in Spanish, sorry about that.
+The comments inside the scripts are in Spanish.
 
 | Folder | What's inside |
 |---|---|
-| `Modelo inicial ISOT` | First version of the five models on ISOT |
-| `Dataset ISOT - Clase Mayoritaria Inicial` | Models trained on the majority class split of ISOT |
-| `Dataset ISOT - Clase Mayoritaria con modelos GS` | Same split, with Grid Search |
-| `Dataset ISOT - Clase Minoritaria Inicial` | Models trained on the minority class split of ISOT |
-| `Dataset ISOT - Clase Minoritaria con modelos GS` | Same split, with Grid Search |
-| `Modelo Decision Tree-ISOT` | ISOT models with Grid Search |
-| `Modelo original CIC-AWS-2018` | First version of the models on CSE-CIC-IDS2018 |
-| `Modelo Inicial CIC con filtrado por TCP` | Same dataset, keeping only TCP traffic |
-| `Modelo Decision Tree - Dataset CIC-AWS-2018` | CSE-CIC-IDS2018 models with Grid Search |
+| `isot-baseline` | First version of the five models on ISOT |
+| `isot-grid-search` | Same models on ISOT, tuned with Grid Search |
+| `isot-majority-class-baseline` | Models trained on the majority class split of ISOT |
+| `isot-majority-class-grid-search` | Same split, with Grid Search |
+| `isot-minority-class-baseline` | Models trained on the minority class split of ISOT |
+| `isot-minority-class-grid-search` | Same split, with Grid Search |
+| `cic2018-baseline` | First version of the models on CSE-CIC-IDS2018 |
+| `cic2018-tcp-baseline` | Same dataset, keeping only TCP traffic |
+| `cic2018-tcp-grid-search` | TCP-only models tuned with Grid Search |
 
 ## Tools
 
